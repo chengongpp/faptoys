@@ -1,0 +1,4 @@
+endpoint = "http://127.0.0.1:1235"
+api_key = ""
+model = "default"
+prompt = "请识别图片中的验证码，只返回验证码文本，不要任何解释。"
